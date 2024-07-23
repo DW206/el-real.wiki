@@ -1,0 +1,1 @@
+Maybe put it in a word or? how about I don't know make it a menu style. I'm gonna enter it into go high level attach AQR code to it and see if I can get people to be able to order off the QR code. Use the QR code to get to the menu. Make the and then make selections through there and have it come back through lead connector on the employees phones.
